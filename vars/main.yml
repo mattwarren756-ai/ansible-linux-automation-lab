@@ -13,6 +13,6 @@ packages:
   - tmux
   - vim
   - wget
-
+  - openssh-server
 system_timezone: Europe/London
 
